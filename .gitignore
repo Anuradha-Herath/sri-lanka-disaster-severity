@@ -1,0 +1,9 @@
+data/raw/*.zip
+data/raw/*.xls
+data/raw/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+catboost_info/
+.venv/
+.env
